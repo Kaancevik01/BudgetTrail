@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+budgettrail.db
+.venv/
+data/locations_cache.json
